@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101011">
+<meta name="description" content="Презентационный макет интерфейса микросервисного конвертера файлов.">
+<title>Микросервисный конвертер файлов — Дарья</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="back" href="../#other-projects">← Портфолио</a>
+  <span class="topbar-note">JAVA · SPRING BOOT</span>
+</header>
+<main>
+  <section class="intro">
+    <div>
+      <p class="eyebrow">ПРОЕКТ / 01</p>
+      <h1>Микросервисный<br>конвертер файлов</h1>
+      <p class="summary">Файл проходит очередь обработки, конвертируется и сохраняется. Подписка задаёт доступные лимиты.</p>
+    </div>
+    <div class="stack" aria-label="Технологии проекта">
+      <span>Java</span><span>Spring Boot</span><span>Kafka</span><span>Redis</span><span>PostgreSQL</span><span>MinIO</span>
+    </div>
+  </section>
+
+  <section class="showcase" aria-label="Презентационный интерфейс конвертера">
+    <div class="app-top">
+      <div class="app-name"><span class="file-mark">↗</span><span>Конвертер файлов</span></div>
+      <nav aria-label="Разделы интерфейса"><a class="active" href="#files">Файлы</a><a href="#subscription">Подписка</a></nav>
+      <span class="demo-tag">ВИЗУАЛЬНЫЙ МАКЕТ</span>
+    </div>
+
+    <div class="app-content" id="files">
+      <div class="section-heading"><div><p class="eyebrow">РАБОЧАЯ ОБЛАСТЬ</p><h2>Конвертация</h2></div><span class="muted">Асинхронная обработка</span></div>
+      <div class="workspace">
+        <div class="upload-card" id="dropzone">
+          <div class="upload-icon" aria-hidden="true">↑</div>
+          <h3>Добавить файл</h3>
+          <p>Выберите файл, чтобы показать его в интерфейсе</p>
+          <label class="select-file" for="file-input">Выбрать файл</label>
+          <input id="file-input" type="file">
+          <p class="file-state" id="file-state" aria-live="polite">Файл пока не выбран</p>
+        </div>
+        <aside class="subscription-card" id="subscription">
+          <div class="subscription-head"><span class="plan-icon">◷</span><span class="eyebrow">ПОДПИСКА</span></div>
+          <h3>Лимиты обработки</h3>
+          <p>Доступный объём и условия обработки определяются планом пользователя.</p>
+          <div class="limit-line"><span>План</span><span>Тариф пользователя</span></div>
+          <div class="limit-line"><span>Лимиты</span><span>По подписке</span></div>
+        </aside>
+      </div>
+
+      <div class="pipeline-heading"><h3>Путь файла</h3><span class="muted">Обработка по шагам</span></div>
+      <ol class="pipeline">
+        <li><span class="step">01</span><strong>Загрузка</strong><small>Запрос принят</small></li>
+        <li><span class="step">02</span><strong>Kafka</strong><small>Очередь задач</small></li>
+        <li><span class="step">03</span><strong>Конвертация</strong><small>Обработка файла</small></li>
+        <li><span class="step">04</span><strong>MinIO</strong><small>Хранение результата</small></li>
+      </ol>
+      <p class="demo-note">Это презентационный макет. Выбор файла показывает его имя, но не отправляет файл на сервер.</p>
+    </div>
+  </section>
+
+  <section class="architecture">
+      <div><p class="eyebrow">СЕРВИСЫ</p><h2>Каждый этап<br>отвечает за своё</h2><a class="repo-link" href="https://github.com/Daryazz65/file-conversion-service" target="_blank" rel="noopener">Код проекта ↗</a></div>
+    <dl>
+      <div><dt>Kafka</dt><dd>Передаёт задачи между этапами обработки.</dd></div>
+      <div><dt>Redis</dt><dd>Поддерживает быстрый доступ к рабочему состоянию.</dd></div>
+      <div><dt>PostgreSQL</dt><dd>Хранит данные приложения.</dd></div>
+      <div><dt>MinIO</dt><dd>Хранит файлы и результаты конвертации.</dd></div>
+    </dl>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
