@@ -7,10 +7,10 @@
 <title>Дарья — Java и C#</title>
 <meta name="description" content="Дарья, разработчик Java и C# с четырёхлетним опытом. Последний вагон и комната воспоминаний GTA VI.">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
-<header><nav aria-label="Навигация"><a href="#work">Проекты</a><a href="#skills">Навыки</a><a href="#advantages">Преимущества</a></nav>
+<header><nav aria-label="Навигация"><a href="#work">Проекты</a><a href="#other-projects">Другие проекты</a><a href="#skills">Навыки</a><a href="#advantages">Преимущества</a></nav>
 <button id="contact" aria-haspopup="dialog">Связаться <span>↗</span></button></header>
 <main>
 <section class="bio" id="skills">
@@ -45,6 +45,45 @@
 <h2>Где еще мы<br>встречались</h2>
 <a href="https://daryazz65.github.io/frameTamer-gta6-memory-room/" target="_blank" rel="noopener">Открыть комнату <span>↗</span></a></div>
 </section>
+<section id="other-projects">
+<div class="title"><h2>Другие проекты</h2><p>Бэкенд, внутренние системы и сайт-приглашение.</p></div>
+<div class="project-grid">
+<a class="project" href="https://github.com/Daryazz65/file-conversion-service" target="_blank" rel="noopener">
+<span class="number">01 / BACKEND</span><h3>Микросервисный конвертер файлов</h3>
+<p>Java · Spring Boot · Kafka · Redis · PostgreSQL · MinIO</p>
+<span class="project-link">GitHub ↗</span></a>
+<a class="project" href="https://github.com/Daryazz65/Mosoblspass" target="_blank" rel="noopener">
+<span class="number">02 / C#</span><h3>Мособлпожспас</h3>
+<p>Учёт оперативных документов и расписания выезда.</p>
+<span class="project-link">GitHub ↗</span></a>
+<a class="project" href="https://github.com/Daryazz65/LearnSpas112" target="_blank" rel="noopener">
+<span class="number">03 / C#</span><h3>LearnSpas112</h3>
+<p>Обучение, тестирование сотрудников и журнал результатов.</p>
+<span class="project-link">GitHub ↗</span></a>
+<a class="project" href="https://github.com/Daryazz65/JavaLearning" target="_blank" rel="noopener">
+<span class="number">04 / C# · WPF</span><h3>Система обучения Java</h3>
+<p>Лекции, тесты и отдельные рабочие пространства для ролей.</p>
+<span class="project-link">GitHub ↗</span></a>
+<a class="project" href="https://github.com/Daryazz65/Catering" target="_blank" rel="noopener">
+<span class="number">05 / C# · WPF</span><h3>Ресторанный кейтеринг</h3>
+<p>Заказы, меню и управление учётными записями.</p>
+<span class="project-link">GitHub ↗</span></a>
+<div class="project wedding-project">
+<div class="wedding-image"><img src="wedding.jpg" alt="Кадр из свадебного видео-приглашения"></div>
+<span class="number">06 / ВИДЕО · 4K</span><h3>Свадебное приглашение</h3>
+<p>Свадебное приглашение с подтверждением участия</p>
+<button class="wedding-play" aria-label="Смотреть свадебное видео-приглашение">Смотреть видео ↗</button></div>
+</div>
+</section>
+<dialog id="wedding-dialog" aria-label="Свадебное видео-приглашение" class="wedding-dialog">
+<button class="close" aria-label="Закрыть">×</button>
+<video controls playsinline preload="none" src="wedding.mp4" aria-label="Свадебное видео-приглашение в 4K"></video>
+</dialog>
+
+<dialog id="wedding-dialog" aria-label="Свадебное видео-приглашение" class="wedding-dialog">
+<button class="close" aria-label="Закрыть">×</button>
+<video controls playsinline preload="none" src="wedding.mp4" aria-label="Свадебное видео-приглашение в 4K"></video>
+</dialog>
 <section id="advantages" aria-labelledby="advantages-title">
 <div>
 <p class="label">Преимущества</p>
@@ -66,7 +105,10 @@
 <a href="mailto:zinina.0525@mail.ru">Email <span>zinina.0525@mail.ru</span></a></dialog>
 <dialog id="photo" aria-label="Кадры из игры"><button class="close" aria-label="Закрыть">×</button><img src="stills.png" alt="Кадры из игры Последний вагон"></dialog>
 <script>
+one('#wedding-dialog .close').onclick=()=>{const v=one('#wedding-dialog video');v.pause();one('#wedding-dialog').close()}
+one('#wedding-dialog').onclick=e=>{if(e.target===one('#wedding-dialog')){const v=one('#wedding-dialog video');v.pause();one('#wedding-dialog').close()}}
 const one=s=>document.querySelector(s)
+one('.wedding-play').onclick=()=>{one('#wedding-dialog').showModal();const v=one('#wedding-dialog video');v.load();v.play().catch(()=>{})}
 one('#contact').onclick=()=>one('#contacts').showModal()
 one('.gallery').onclick=()=>one('#photo').showModal()
 for(const d of document.querySelectorAll('dialog')){

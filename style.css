@@ -79,3 +79,20 @@ dl{grid-template-columns:1fr;gap:3px}dt,dd{padding:0}dt:not(:first-child){paddin
 #pitch p{font-size:clamp(16px,1.27vw,21px);color:#c9c8cb;text-wrap:pretty}
 #pitch p+p{margin-top:1em}
 @media(max-width:850px){#pitch{grid-template-columns:1fr}}
+#other-projects .title p{max-width:38ch}
+.project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#38383b;border:1px solid #38383b}
+.project{position:relative;display:flex;flex-direction:column;align-items:flex-start;min-height:248px;padding:24px;background:#101011;transition:background .18s}
+.project[href]:hover,.project[href]:focus-visible{background:#19191b}
+.project .number{font:12px monospace;color:#aaa9ad;letter-spacing:.04em}
+.project h3{margin:38px 0 11px;font-size:clamp(22px,2vw,29px);font-weight:500;line-height:1.12;letter-spacing:-.04em}
+.project p{max-width:38ch;margin:0;color:#bab9bb;font-size:15px;line-height:1.5}
+.project-link{margin-top:auto;padding-top:24px;color:var(--acid)}
+.wedding-image{width:calc(100% + 48px);height:145px;margin:-24px -24px 20px;overflow:hidden;background:#080809}
+.wedding-image img{width:100%;height:100%;object-fit:cover}
+.wedding-project h3{margin:16px 0 9px}
+.wedding-play{margin-top:auto;padding-top:22px;color:var(--acid);text-align:left}
+.wedding-dialog{position:relative;width:min(92vw,1200px);max-width:1200px;padding:0;border:1px solid #555;background:#080809}
+.wedding-dialog video{display:block;width:100%;max-height:88dvh;aspect-ratio:16/9;object-fit:contain}
+.wedding-dialog .close{z-index:2;cursor:pointer}
+@media(max-width:850px){.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:490px){.project-grid{grid-template-columns:1fr}.project{min-height:210px;padding:21px}.project h3{margin-top:27px}.wedding-image{width:calc(100% + 42px);margin:-21px -21px 16px}}
