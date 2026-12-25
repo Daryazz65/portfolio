@@ -7,7 +7,7 @@
 <title>Дарья — Java и C#</title>
 <meta name="description" content="Дарья, разработчик Java и C# с четырёхлетним опытом. Последний вагон и комната воспоминаний GTA VI.">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=10">
+<link rel="stylesheet" href="style.css?v=11">
 </head>
 <body>
 <header><nav aria-label="Навигация"><a href="#work">Проекты</a><a href="#other-projects">Другие проекты</a><a href="#skills">Навыки</a><a href="#advantages">Преимущества</a></nav>
@@ -46,14 +46,14 @@
 <a href="https://daryazz65.github.io/frameTamer-gta6-memory-room/" target="_blank" rel="noopener">Открыть комнату <span>↗</span></a></div>
 </section>
 <section id="other-projects">
-<div class="title"><h2>Не игрульки</h2><p>Пять готовых систем и свадебный сайт.</p></div>
+<div class="title"><h2>Не игрульки</h2></div>
 <div class="project-grid">
 <article class="project"><span class="number">01 / JAVA</span><h3>Микросервисный конвертер файлов</h3><p>Kafka · Redis · PostgreSQL · MinIO · система подписки</p><button class="project-open" data-project="converter">Подробнее ↗</button></article>
-<article class="project"><span class="number">02 / C#</span><h3>Мособлпожспас</h3><p>Расписание выезда и оперативные документы.</p><button class="project-open" data-project="spas">Подробнее ↗</button></article>
-<article class="project"><span class="number">03 / C#</span><h3>LearnSpas112</h3><p>Обучение, тесты и результаты сотрудников.</p><button class="project-open" data-project="learn">Подробнее ↗</button></article>
+<article class="project"><span class="number">02 / C#</span><h3>Программа для МЧС</h3><p>ГУ МО «Мособлпожспас» · расписание выезда</p><button class="project-open" data-project="spas">Подробнее ↗</button></article>
+<article class="project"><span class="number">03 / C#</span><h3>LearnSpas112</h3><p>Обучение операторов ГБУ «Система 112».</p><button class="project-open" data-project="learn">Подробнее ↗</button></article>
 <article class="project"><span class="number">04 / C# · WPF</span><h3>Система обучения Java</h3><p>Лекции, тесты и кабинеты по ролям.</p><button class="project-open" data-project="java">Подробнее ↗</button></article>
 <article class="project"><span class="number">05 / C# · WPF</span><h3>Ресторанный кейтеринг</h3><p>Каталог блюд и обработка заказов.</p><button class="project-open" data-project="catering">Подробнее ↗</button></article>
-<article class="project"><span class="number">06 / ВЕБ</span><h3>Свадебный сайт</h3><p>Цифровое приглашение и форма ответа.</p><button class="project-open" data-project="wedding">Подробнее ↗</button></article>
+<article class="project"><span class="number">06 / ВЕБ</span><h3>Свадебный сайт</h3><p>Цифровое приглашение и форма ответа.</p><a class="project-link" href="https://daryazz65.github.io/kd-wedding-rsvp/" target="_blank" rel="noopener">Открыть сайт ↗</a></article>
 </div>
 </section>
 <dialog id="project-detail" aria-label="Описание проекта"><button class="close" aria-label="Закрыть">×</button><span class="number" id="detail-tech"></span><h2 id="detail-title"></h2><p id="detail-copy"></p><a id="detail-link" class="project-link" target="_blank" rel="noopener">Открыть на GitHub ↗</a></dialog>
@@ -79,8 +79,8 @@
 <dialog id="photo" aria-label="Кадры из игры"><button class="close" aria-label="Закрыть">×</button><img src="stills.png" alt="Кадры из игры Последний вагон"></dialog>
 <script>
 const one=s=>document.querySelector(s)
-const details={converter:['Java · Spring Boot · подписки','Микросервисный конвертер файлов','Загрузка и асинхронная обработка файлов. Подписки и лимиты пользователей. Kafka, Redis, PostgreSQL, MinIO.','file-conversion-service'],spas:['C# · WPF','Мособлпожспас','Документ «Расписание выезда», журнал, поиск и рабочие окна диспетчера.','Mosoblspass'],learn:['C# · WPF','LearnSpas112','Учебные материалы, тесты и фиксация результатов сотрудников.','LearnSpas112'],java:['C# · WPF · SQL','Система обучения Java','Лекции и тесты. Отдельные кабинеты ученика, преподавателя, оператора и администратора.','JavaLearning'],catering:['C# · WPF · SQL','Ресторанный кейтеринг','Каталог блюд, оформление заказов и рабочие места клиента, менеджера и администратора.','Catering'],wedding:['ВЕБ · RSVP','Свадебный сайт','Сайт-приглашение с подтверждением участия.','kd-wedding-rsvp']}
-for(const button of document.querySelectorAll('.project-open'))button.onclick=()=>{const d=details[button.dataset.project];one('#detail-tech').textContent=d[0];one('#detail-title').textContent=d[1];one('#detail-copy').textContent=d[2];one('#detail-link').href='https://github.com/Daryazz65/'+d[3];one('#project-detail').showModal()}
+const details={converter:['Java · Spring Boot · Kafka · Redis · PostgreSQL · MinIO · подписки','Микросервисный конвертер файлов','Загрузка и асинхронная конвертация. Подписки, тарифы и лимиты пользователей.'],spas:['C# · WPF','Программа для МЧС','ГУ МО «Мособлпожспас». Учёт и поиск оперативных документов, расписание выезда, рабочие места диспетчера и администратора.'],learn:['C# · WPF','LearnSpas112','Программа для обучения операторов ГБУ «Система 112». Учебные материалы, тесты и учёт результатов.'],java:['C# · WPF · SQL','Система обучения Java','Лекции и тесты. Отдельные кабинеты ученика, преподавателя, оператора и администратора.'],catering:['C# · WPF · SQL','Ресторанный кейтеринг','Каталог блюд, оформление заказов и рабочие места клиента, менеджера и администратора.']}
+for(const button of document.querySelectorAll('.project-open'))button.onclick=()=>{const d=details[button.dataset.project];one('#detail-tech').textContent=d[0];one('#detail-title').textContent=d[1];one('#detail-copy').textContent=d[2];one('#detail-link').href='https://github.com/Daryazz65/'+({converter:'file-conversion-service',spas:'Mosoblspass',learn:'LearnSpas112',java:'JavaLearning',catering:'Catering'}[button.dataset.project]);one('#project-detail').showModal()}
 one('#project-detail .close').onclick=()=>one('#project-detail').close()
 one('#project-detail').onclick=e=>{if(e.target===one('#project-detail'))one('#project-detail').close()}
 one('#contact').onclick=()=>one('#contacts').showModal()
