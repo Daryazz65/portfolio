@@ -7,7 +7,7 @@
 <title>Дарья — Java и C#</title>
 <meta name="description" content="Дарья, разработчик Java и C# с четырёхлетним опытом. Последний вагон и комната воспоминаний GTA VI.">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="style.css?v=12">
 </head>
 <body>
 <header><nav aria-label="Навигация"><a href="#work">Проекты</a><a href="#other-projects">Другие проекты</a><a href="#skills">Навыки</a><a href="#advantages">Преимущества</a></nav>
@@ -48,15 +48,15 @@
 <section id="other-projects">
 <div class="title"><h2>Не игрульки</h2></div>
 <div class="project-grid">
-<article class="project"><span class="number">01 / JAVA</span><h3>Микросервисный конвертер файлов</h3><p>Kafka · Redis · PostgreSQL · MinIO · система подписки</p><button class="project-open" data-project="converter">Подробнее ↗</button></article>
-<article class="project"><span class="number">02 / C#</span><h3>Программа для МЧС</h3><p>ГУ МО «Мособлпожспас» · расписание выезда</p><button class="project-open" data-project="spas">Подробнее ↗</button></article>
-<article class="project"><span class="number">03 / C#</span><h3>LearnSpas112</h3><p>Обучение операторов ГБУ «Система 112».</p><button class="project-open" data-project="learn">Подробнее ↗</button></article>
-<article class="project"><span class="number">04 / C# · WPF</span><h3>Система обучения Java</h3><p>Лекции, тесты и кабинеты по ролям.</p><button class="project-open" data-project="java">Подробнее ↗</button></article>
-<article class="project"><span class="number">05 / C# · WPF</span><h3>Ресторанный кейтеринг</h3><p>Каталог блюд и обработка заказов.</p><button class="project-open" data-project="catering">Подробнее ↗</button></article>
-<article class="project"><span class="number">06 / ВЕБ</span><h3>Свадебный сайт</h3><p>Цифровое приглашение и форма ответа.</p><a class="project-link" href="https://daryazz65.github.io/kd-wedding-rsvp/" target="_blank" rel="noopener">Открыть сайт ↗</a></article>
+<article class="project"><span class="number">01 / JAVA</span><img class="project-shot" src="screenshots/converter-architecture.svg" alt="Схема микросервисного конвертера"><h3>Микросервисный конвертер файлов</h3><p>Kafka · Redis · PostgreSQL · MinIO · система подписки</p><button class="project-open" data-project="converter">Подробнее ↗</button></article>
+<article class="project"><span class="number">02 / C#</span><img class="project-shot" src="screenshots/mosoblspass.png" alt="Экран авторизации программы Мособлпожспас"><h3>Программа для МЧС</h3><p>ГУ МО «Мособлпожспас» · расписание выезда</p><button class="project-open" data-project="spas">Подробнее ↗</button></article>
+<article class="project"><span class="number">03 / C#</span><img class="project-shot" src="screenshots/learnspas112.png" alt="Экран авторизации LearnSpas112"><h3>LearnSpas112</h3><p>Обучение операторов ГБУ «Система 112».</p><button class="project-open" data-project="learn">Подробнее ↗</button></article>
+<article class="project"><span class="number">04 / C# · WPF</span><img class="project-shot" src="screenshots/java-learning.png" alt="Экран авторизации системы обучения Java"><h3>Система обучения Java</h3><p>Лекции, тесты и кабинеты по ролям.</p><button class="project-open" data-project="java">Подробнее ↗</button></article>
+<article class="project"><span class="number">05 / C# · WPF</span><img class="project-shot" src="screenshots/catering.png" alt="Экран авторизации системы ресторанного кейтеринга"><h3>Ресторанный кейтеринг</h3><p>Каталог блюд и обработка заказов.</p><button class="project-open" data-project="catering">Подробнее ↗</button></article>
+<article class="project wedding-project"><span class="number">06 / ВЕБ</span><h3>Свадебный сайт</h3><p>Цифровое приглашение и форма ответа.</p><a class="project-link" href="https://kd-wedding-rsvp.pages.dev/invite/" target="_blank" rel="noopener">Открыть сайт ↗</a></article>
 </div>
 </section>
-<dialog id="project-detail" aria-label="Описание проекта"><button class="close" aria-label="Закрыть">×</button><span class="number" id="detail-tech"></span><h2 id="detail-title"></h2><p id="detail-copy"></p><a id="detail-link" class="project-link" target="_blank" rel="noopener">Открыть на GitHub ↗</a></dialog>
+<dialog id="project-detail" aria-label="Описание проекта"><button class="close" aria-label="Закрыть">×</button><img id="detail-shot" class="detail-shot" alt=""><span class="number" id="detail-tech"></span><h2 id="detail-title"></h2><p id="detail-copy"></p><a id="detail-link" class="project-link" target="_blank" rel="noopener">Открыть на GitHub ↗</a></dialog>
 <section id="advantages" aria-labelledby="advantages-title">
 <div>
 <p class="label">Преимущества</p>
@@ -79,8 +79,8 @@
 <dialog id="photo" aria-label="Кадры из игры"><button class="close" aria-label="Закрыть">×</button><img src="stills.png" alt="Кадры из игры Последний вагон"></dialog>
 <script>
 const one=s=>document.querySelector(s)
-const details={converter:['Java · Spring Boot · Kafka · Redis · PostgreSQL · MinIO · подписки','Микросервисный конвертер файлов','Загрузка и асинхронная конвертация. Подписки, тарифы и лимиты пользователей.'],spas:['C# · WPF','Программа для МЧС','ГУ МО «Мособлпожспас». Учёт и поиск оперативных документов, расписание выезда, рабочие места диспетчера и администратора.'],learn:['C# · WPF','LearnSpas112','Программа для обучения операторов ГБУ «Система 112». Учебные материалы, тесты и учёт результатов.'],java:['C# · WPF · SQL','Система обучения Java','Лекции и тесты. Отдельные кабинеты ученика, преподавателя, оператора и администратора.'],catering:['C# · WPF · SQL','Ресторанный кейтеринг','Каталог блюд, оформление заказов и рабочие места клиента, менеджера и администратора.']}
-for(const button of document.querySelectorAll('.project-open'))button.onclick=()=>{const d=details[button.dataset.project];one('#detail-tech').textContent=d[0];one('#detail-title').textContent=d[1];one('#detail-copy').textContent=d[2];one('#detail-link').href='https://github.com/Daryazz65/'+({converter:'file-conversion-service',spas:'Mosoblspass',learn:'LearnSpas112',java:'JavaLearning',catering:'Catering'}[button.dataset.project]);one('#project-detail').showModal()}
+const details={converter:['Java · Spring Boot · Kafka · Redis · PostgreSQL · MinIO · подписки','Микросервисный конвертер файлов','Загрузка и асинхронная конвертация. Подписки, тарифы и лимиты пользователей.','screenshots/converter-architecture.svg','Схема сервисов конвертера'],spas:['C# · WPF','Программа для МЧС','Государственное учреждение Московской области «Московская областная противопожарно-спасательная служба» (ГУ МО «Мособлпожспас»). Расписание выезда и оперативные документы.','screenshots/mosoblspass.png','Экран авторизации программы Мособлпожспас'],learn:['C# · WPF','LearnSpas112','Программа для обучения операторов ГБУ «Система 112». Учебные материалы, тесты и учёт результатов.','screenshots/learnspas112.png','Экран авторизации LearnSpas112'],java:['C# · WPF · SQL','Система обучения Java','Лекции и тесты. Отдельные кабинеты ученика, преподавателя, оператора и администратора.','screenshots/java-learning.png','Экран авторизации системы обучения Java'],catering:['C# · WPF · SQL','Ресторанный кейтеринг','Каталог блюд, оформление заказов и рабочие места клиента, менеджера и администратора.','screenshots/catering.png','Экран авторизации системы ресторанного кейтеринга']}
+for(const button of document.querySelectorAll('.project-open'))button.onclick=()=>{const d=details[button.dataset.project];one('#detail-tech').textContent=d[0];one('#detail-title').textContent=d[1];one('#detail-copy').textContent=d[2];one('#detail-shot').src=d[3];one('#detail-shot').alt=d[4];one('#detail-link').href='https://github.com/Daryazz65/'+({converter:'file-conversion-service',spas:'Mosoblspass',learn:'LearnSpas112',java:'JavaLearning',catering:'Catering'}[button.dataset.project]);one('#project-detail').showModal()}
 one('#project-detail .close').onclick=()=>one('#project-detail').close()
 one('#project-detail').onclick=e=>{if(e.target===one('#project-detail'))one('#project-detail').close()}
 one('#contact').onclick=()=>one('#contacts').showModal()

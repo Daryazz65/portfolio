@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Схема микросервисного конвертера файлов</title>
+  <desc id="desc">Поток файлов через Kafka, обработку микросервисом, хранение в MinIO, метаданные в PostgreSQL, кэширование в Redis и подписки.</desc>
+  <rect width="960" height="540" fill="#121214"/>
+  <g fill="none" stroke="#53535a" stroke-width="2">
+    <path d="M190 270h72M390 270h72M590 270h72M760 300v100H482v-74M480 300v100H240v-98"/>
+    <path d="M190 268l-10-6v16zM390 268l-10-6v16zM590 268l-10-6v16zM760 300l-6 10h12z" fill="#53535a"/>
+  </g>
+  <g font-family="Arial,sans-serif" text-anchor="middle">
+    <text x="52" y="72" fill="#a4a4aa" font-size="17" letter-spacing="2">JAVA · SPRING BOOT</text>
+    <g fill="#19191d" stroke="#505056" stroke-width="1.5">
+      <rect x="55" y="226" width="135" height="88" rx="8"/>
+      <rect x="255" y="226" width="135" height="88" rx="8"/>
+      <rect x="455" y="226" width="135" height="88" rx="8"/>
+      <rect x="655" y="226" width="135" height="88" rx="8"/>
+      <rect x="164" y="394" width="152" height="74" rx="8"/>
+      <rect x="405" y="394" width="152" height="74" rx="8"/>
+      <rect x="646" y="394" width="152" height="74" rx="8"/>
+    </g>
+    <g fill="#f2f1ec" font-size="22">
+      <text x="122" y="280">Файл</text><text x="322" y="280">Kafka</text>
+      <text x="522" y="266">Конвертация</text><text x="522" y="291">микросервисы</text>
+      <text x="722" y="280">Результат</text>
+      <text x="240" y="440">PostgreSQL</text><text x="481" y="440">Redis</text><text x="722" y="440">MinIO</text>
+    </g>
+    <g fill="#e1fa70" font-size="15" letter-spacing="1.4">
+      <text x="480" y="510">ПОДПИСКИ · ТАРИФЫ · ЛИМИТЫ</text>
+    </g>
+  </g>
+</svg>

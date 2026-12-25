@@ -79,12 +79,15 @@ dl{grid-template-columns:1fr;gap:3px}dt,dd{padding:0}dt:not(:first-child){paddin
 #pitch p{font-size:clamp(16px,1.27vw,21px);color:#c9c8cb;text-wrap:pretty}
 #pitch p+p{margin-top:1em}
 @media(max-width:850px){#pitch{grid-template-columns:1fr}}
+@media(max-width:490px){.project-shot{width:calc(100% + 42px);margin-inline:-21px}}
 #other-projects .title p{max-width:38ch}
 .project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#38383b;border:1px solid #38383b}
 .project{position:relative;display:flex;flex-direction:column;align-items:flex-start;min-height:248px;padding:24px;background:#101011;transition:background .18s}
 .project[href]:hover,.project[href]:focus-visible{background:#19191b}
 .project .number{font:12px monospace;color:#aaa9ad;letter-spacing:.04em}
+.project-shot{width:calc(100% + 48px);height:auto;aspect-ratio:16/9;object-fit:cover;margin:18px -24px 0;background:#19191b;border-block:1px solid #38383b}
 .project h3{margin:38px 0 11px;font-size:clamp(22px,2vw,29px);font-weight:500;line-height:1.12;letter-spacing:-.04em}
+.project-shot+h3{margin-top:18px}
 .project p{max-width:38ch;margin:0;color:#bab9bb;font-size:15px;line-height:1.5}
 .project-link{margin-top:auto;padding-top:24px;color:var(--acid)}
 .wedding-image{width:calc(100% + 48px);height:145px;margin:-24px -24px 20px;overflow:hidden;background:#080809}
@@ -97,7 +100,9 @@ dl{grid-template-columns:1fr;gap:3px}dt,dd{padding:0}dt:not(:first-child){paddin
 @media(max-width:850px){.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:490px){.project-grid{grid-template-columns:1fr}.project{min-height:210px;padding:21px}.project h3{margin-top:27px}.wedding-image{width:calc(100% + 42px);margin:-21px -21px 16px}}
 .project-open{margin-top:auto;padding-top:24px;color:var(--acid);text-align:left}
-#project-detail{position:relative;width:min(92vw,560px);padding:30px;background:#19191b;border:1px solid #444}
+#project-detail{position:relative;width:min(92vw,560px);max-height:88dvh;overflow:auto;padding:30px;background:#19191b;border:1px solid #444}
+#project-detail .detail-shot{width:100%;aspect-ratio:16/9;object-fit:cover;margin-bottom:22px;border:1px solid #38383b;background:#101011}
 #project-detail h2{font-size:clamp(34px,5vw,56px);margin:28px 0 16px}
 #project-detail p{color:#c6c5c7;line-height:1.55}
 #project-detail .project-link{display:inline-block}
+@media(max-width:490px){.project-shot{width:calc(100% + 42px);margin-inline:-21px}}
