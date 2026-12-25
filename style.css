@@ -69,3 +69,8 @@ dl{grid-template-columns:1fr;gap:3px}dt,dd{padding:0}dt:not(:first-child){paddin
 #advantages dd{border:0;color:#bab9bb;padding:0 0 12px;line-height:1.4}
 @media(max-width:850px){#advantages{grid-template-columns:1fr;gap:32px}}
 @media(max-width:490px){header{flex-wrap:wrap;height:auto;padding:16px 0;gap:14px}nav{width:100%;order:2}#contact{margin-left:auto}}
+@media(min-width:851px){
+ .pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .pair .gallery{grid-column:2;grid-row:1 / 3}
+ .pair .gallery img{position:absolute;height:100%;object-fit:contain}
+}
