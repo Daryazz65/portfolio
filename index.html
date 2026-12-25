@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101011">
+<title>Дарья — Java и C#</title>
+<meta name="description" content="Дарья, разработчик Java и C# с четырёхлетним опытом. Последний вагон и комната воспоминаний GTA VI.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><nav aria-label="Навигация"><a href="#work">Проекты</a><a href="#skills">Навыки</a></nav>
+<button id="contact" aria-haspopup="dialog">Связаться <span>↗</span></button></header>
+<main>
+<section class="bio" id="skills">
+<div><h1>Дарья<span>.</span></h1>
+<p>Разработчик Java и C#<br>с четырёхлетним опытом.</p></div>
+<dl>
+<dt>Игры и 3D</dt><dd>C#, Unity, Blender, 3D-моделирование, анимация, освещение и коллизии</dd>
+<dt>Бэкенд</dt><dd>Java 17, Spring Boot, Spring Security, OAuth 2.0, REST API, микросервисы, Spring Cloud Gateway, Eureka, OpenFeign</dd>
+<dt>Данные</dt><dd>SQL, PostgreSQL, Spring Data JPA, Hibernate, Flyway, Redis, Apache Kafka, MinIO</dd>
+<dt>Инструменты</dt><dd>Git, Maven, Docker Compose, JUnit 5, Mockito, Testcontainers</dd>
+</dl>
+</section>
+<section id="work">
+<div class="title"><h2>Последний вагон</h2>
+<p>Твой личный будущий Fears To Fathom с коллизиями (прототип, находится в стадии разработки).</p></div>
+<div class="pair">
+<div class="film"><video playsinline controls preload="none" poster="train.jpg" src="train.mp4" aria-label="Последний вагон, трейлер в 4K"></video><button class="play" aria-label="Смотреть трейлер"></button><small>4K &nbsp; / &nbsp; 00:26</small></div>
+<button class="gallery" aria-label="Увеличить коллаж из игры"><img src="stills.png" alt="Ночные станции, поезда и Саша на байке"><span>⤢</span></button>
+</div>
+</section>
+<section class="room">
+<div class="film"><video playsinline controls preload="none" poster="room.jpg" src="room.mp4" aria-label="Видео комнаты воспоминаний GTA VI"></video><button class="play" aria-label="Смотреть видео комнаты"></button><small>00:18</small></div>
+<div><p>Комната воспоминаний GTA VI</p>
+<h2>Где еще мы<br>встречались</h2>
+<a href="https://daryazz65.github.io/frameTamer-gta6-memory-room/" target="_blank" rel="noopener">Открыть комнату <span>↗</span></a></div>
+</section>
+</main>
+<dialog id="contacts" aria-label="Контакты"><button class="close" aria-label="Закрыть">×</button><h2>Связаться</h2>
+<a href="https://t.me/d_zinina" target="_blank" rel="noopener">Telegram <span>@d_zinina</span></a>
+<a href="https://www.instagram.com/zinina___d/" target="_blank" rel="noopener">Instagram <span>@zinina___d</span></a>
+<a href="mailto:zinina.0525@mail.ru">Email <span>zinina.0525@mail.ru</span></a></dialog>
+<dialog id="photo" aria-label="Кадры из игры"><button class="close" aria-label="Закрыть">×</button><img src="stills.png" alt="Кадры из игры Последний вагон"></dialog>
+<script>
+const one=s=>document.querySelector(s)
+one('#contact').onclick=()=>one('#contacts').showModal()
+one('.gallery').onclick=()=>one('#photo').showModal()
+for(const d of document.querySelectorAll('dialog')){
+ d.querySelector('button').onclick=()=>d.close()
+ d.onclick=e=>{if(e.target===d)d.close()}
+}
+for(const v of document.querySelectorAll('video')){
+ const box=v.parentElement
+ v.controls=false
+ box.querySelector('button').onclick=()=>{box.classList.add('started');v.controls=true;v.play().catch(()=>{})}
+ v.onplay=()=>{for(const other of document.querySelectorAll('video'))if(other!==v)other.pause()}
+ v.onended=()=>{v.controls=false;box.classList.remove('started');v.load()}
+}
+</script>
+</body></html>
