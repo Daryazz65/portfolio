@@ -64,8 +64,8 @@ dl{grid-template-columns:1fr;gap:3px}dt,dd{padding:0}dt:not(:first-child){paddin
 #advantages h2{font-size:clamp(38px,4.2vw,68px);line-height:1.04;text-wrap:balance}
 #advantages .lead{margin-top:24px;color:#bab9bb;font-size:clamp(17px,1.42vw,22px);max-width:38ch}
 #advantages dl{display:block}
-#advantages dt{font-size:1.23em;letter-spacing:-.025em;color:#f5f4ef;padding:18px 0 5px}
+#advantages dt{font-size:1.23em;letter-spacing:-.025em;color:#f5f4ef;padding:12px 0 3px}
 #advantages dt:first-child{padding-top:0}
-#advantages dd{border:0;color:#bab9bb;padding:0 0 18px;line-height:1.55}
+#advantages dd{border:0;color:#bab9bb;padding:0 0 12px;line-height:1.4}
 @media(max-width:850px){#advantages{grid-template-columns:1fr;gap:32px}}
 @media(max-width:490px){header{flex-wrap:wrap;height:auto;padding:16px 0;gap:14px}nav{width:100%;order:2}#contact{margin-left:auto}}
