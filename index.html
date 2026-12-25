@@ -7,7 +7,7 @@
 <title>Дарья — Java и C#</title>
 <meta name="description" content="Дарья, разработчик Java и C# с четырёхлетним опытом. Последний вагон и комната воспоминаний GTA VI.">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
 <header><nav aria-label="Навигация"><a href="#work">Проекты</a><a href="#other-projects">Другие проекты</a><a href="#skills">Навыки</a><a href="#advantages">Преимущества</a></nav>
@@ -46,44 +46,17 @@
 <a href="https://daryazz65.github.io/frameTamer-gta6-memory-room/" target="_blank" rel="noopener">Открыть комнату <span>↗</span></a></div>
 </section>
 <section id="other-projects">
-<div class="title"><h2>Другие проекты</h2><p>Бэкенд, внутренние системы и сайт-приглашение.</p></div>
+<div class="title"><h2>Не игрульки</h2><p>Пять готовых систем и свадебный сайт.</p></div>
 <div class="project-grid">
-<a class="project" href="https://github.com/Daryazz65/file-conversion-service" target="_blank" rel="noopener">
-<span class="number">01 / BACKEND</span><h3>Микросервисный конвертер файлов</h3>
-<p>Java · Spring Boot · Kafka · Redis · PostgreSQL · MinIO</p>
-<span class="project-link">GitHub ↗</span></a>
-<a class="project" href="https://github.com/Daryazz65/Mosoblspass" target="_blank" rel="noopener">
-<span class="number">02 / C#</span><h3>Мособлпожспас</h3>
-<p>Учёт оперативных документов и расписания выезда.</p>
-<span class="project-link">GitHub ↗</span></a>
-<a class="project" href="https://github.com/Daryazz65/LearnSpas112" target="_blank" rel="noopener">
-<span class="number">03 / C#</span><h3>LearnSpas112</h3>
-<p>Обучение, тестирование сотрудников и журнал результатов.</p>
-<span class="project-link">GitHub ↗</span></a>
-<a class="project" href="https://github.com/Daryazz65/JavaLearning" target="_blank" rel="noopener">
-<span class="number">04 / C# · WPF</span><h3>Система обучения Java</h3>
-<p>Лекции, тесты и отдельные рабочие пространства для ролей.</p>
-<span class="project-link">GitHub ↗</span></a>
-<a class="project" href="https://github.com/Daryazz65/Catering" target="_blank" rel="noopener">
-<span class="number">05 / C# · WPF</span><h3>Ресторанный кейтеринг</h3>
-<p>Заказы, меню и управление учётными записями.</p>
-<span class="project-link">GitHub ↗</span></a>
-<div class="project wedding-project">
-<div class="wedding-image"><img src="wedding.jpg" alt="Кадр из свадебного видео-приглашения"></div>
-<span class="number">06 / ВИДЕО · 4K</span><h3>Свадебное приглашение</h3>
-<p>Свадебное приглашение с подтверждением участия</p>
-<button class="wedding-play" aria-label="Смотреть свадебное видео-приглашение">Смотреть видео ↗</button></div>
+<article class="project"><span class="number">01 / JAVA</span><h3>Микросервисный конвертер файлов</h3><p>Kafka · Redis · PostgreSQL · MinIO · система подписки</p><button class="project-open" data-project="converter">Подробнее ↗</button></article>
+<article class="project"><span class="number">02 / C#</span><h3>Мособлпожспас</h3><p>Расписание выезда и оперативные документы.</p><button class="project-open" data-project="spas">Подробнее ↗</button></article>
+<article class="project"><span class="number">03 / C#</span><h3>LearnSpas112</h3><p>Обучение, тесты и результаты сотрудников.</p><button class="project-open" data-project="learn">Подробнее ↗</button></article>
+<article class="project"><span class="number">04 / C# · WPF</span><h3>Система обучения Java</h3><p>Лекции, тесты и кабинеты по ролям.</p><button class="project-open" data-project="java">Подробнее ↗</button></article>
+<article class="project"><span class="number">05 / C# · WPF</span><h3>Ресторанный кейтеринг</h3><p>Каталог блюд и обработка заказов.</p><button class="project-open" data-project="catering">Подробнее ↗</button></article>
+<article class="project"><span class="number">06 / ВЕБ</span><h3>Свадебный сайт</h3><p>Цифровое приглашение и форма ответа.</p><button class="project-open" data-project="wedding">Подробнее ↗</button></article>
 </div>
 </section>
-<dialog id="wedding-dialog" aria-label="Свадебное видео-приглашение" class="wedding-dialog">
-<button class="close" aria-label="Закрыть">×</button>
-<video controls playsinline preload="none" src="wedding.mp4" aria-label="Свадебное видео-приглашение в 4K"></video>
-</dialog>
-
-<dialog id="wedding-dialog" aria-label="Свадебное видео-приглашение" class="wedding-dialog">
-<button class="close" aria-label="Закрыть">×</button>
-<video controls playsinline preload="none" src="wedding.mp4" aria-label="Свадебное видео-приглашение в 4K"></video>
-</dialog>
+<dialog id="project-detail" aria-label="Описание проекта"><button class="close" aria-label="Закрыть">×</button><span class="number" id="detail-tech"></span><h2 id="detail-title"></h2><p id="detail-copy"></p><a id="detail-link" class="project-link" target="_blank" rel="noopener">Открыть на GitHub ↗</a></dialog>
 <section id="advantages" aria-labelledby="advantages-title">
 <div>
 <p class="label">Преимущества</p>
@@ -105,10 +78,11 @@
 <a href="mailto:zinina.0525@mail.ru">Email <span>zinina.0525@mail.ru</span></a></dialog>
 <dialog id="photo" aria-label="Кадры из игры"><button class="close" aria-label="Закрыть">×</button><img src="stills.png" alt="Кадры из игры Последний вагон"></dialog>
 <script>
-one('#wedding-dialog .close').onclick=()=>{const v=one('#wedding-dialog video');v.pause();one('#wedding-dialog').close()}
-one('#wedding-dialog').onclick=e=>{if(e.target===one('#wedding-dialog')){const v=one('#wedding-dialog video');v.pause();one('#wedding-dialog').close()}}
 const one=s=>document.querySelector(s)
-one('.wedding-play').onclick=()=>{one('#wedding-dialog').showModal();const v=one('#wedding-dialog video');v.load();v.play().catch(()=>{})}
+const details={converter:['Java · Spring Boot · подписки','Микросервисный конвертер файлов','Загрузка и асинхронная обработка файлов. Подписки и лимиты пользователей. Kafka, Redis, PostgreSQL, MinIO.','file-conversion-service'],spas:['C# · WPF','Мособлпожспас','Документ «Расписание выезда», журнал, поиск и рабочие окна диспетчера.','Mosoblspass'],learn:['C# · WPF','LearnSpas112','Учебные материалы, тесты и фиксация результатов сотрудников.','LearnSpas112'],java:['C# · WPF · SQL','Система обучения Java','Лекции и тесты. Отдельные кабинеты ученика, преподавателя, оператора и администратора.','JavaLearning'],catering:['C# · WPF · SQL','Ресторанный кейтеринг','Каталог блюд, оформление заказов и рабочие места клиента, менеджера и администратора.','Catering'],wedding:['ВЕБ · RSVP','Свадебный сайт','Сайт-приглашение с подтверждением участия.','kd-wedding-rsvp']}
+for(const button of document.querySelectorAll('.project-open'))button.onclick=()=>{const d=details[button.dataset.project];one('#detail-tech').textContent=d[0];one('#detail-title').textContent=d[1];one('#detail-copy').textContent=d[2];one('#detail-link').href='https://github.com/Daryazz65/'+d[3];one('#project-detail').showModal()}
+one('#project-detail .close').onclick=()=>one('#project-detail').close()
+one('#project-detail').onclick=e=>{if(e.target===one('#project-detail'))one('#project-detail').close()}
 one('#contact').onclick=()=>one('#contacts').showModal()
 one('.gallery').onclick=()=>one('#photo').showModal()
 for(const d of document.querySelectorAll('dialog')){

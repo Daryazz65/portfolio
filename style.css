@@ -96,3 +96,8 @@ dl{grid-template-columns:1fr;gap:3px}dt,dd{padding:0}dt:not(:first-child){paddin
 .wedding-dialog .close{z-index:2;cursor:pointer}
 @media(max-width:850px){.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:490px){.project-grid{grid-template-columns:1fr}.project{min-height:210px;padding:21px}.project h3{margin-top:27px}.wedding-image{width:calc(100% + 42px);margin:-21px -21px 16px}}
+.project-open{margin-top:auto;padding-top:24px;color:var(--acid);text-align:left}
+#project-detail{position:relative;width:min(92vw,560px);padding:30px;background:#19191b;border:1px solid #444}
+#project-detail h2{font-size:clamp(34px,5vw,56px);margin:28px 0 16px}
+#project-detail p{color:#c6c5c7;line-height:1.55}
+#project-detail .project-link{display:inline-block}
